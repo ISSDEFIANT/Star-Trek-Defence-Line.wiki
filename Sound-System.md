@@ -1,0 +1,1 @@
+Sound System is represented by `AudioMixer` in `Assets/` folder. All sound sources and other mixers **must** use this mixer as an output. It is controlled by `Sound/SoundControl` script, which is used to change mixer levels, save and load them. 
